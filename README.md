@@ -1,7 +1,7 @@
 <div align="center">
  
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:282828,100:3c5a3c&height=200&section=header&text=leaf&fontColor=b8bb26&fontSize=70&desc=Security%20%E2%80%A2%20Linux%20%E2%80%A2%20Low%20Level&descSize=18&descAlignY=62)
- 
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:282828,100:3c5a3c&height=200&section=header&text=leaf&fontColor=b8bb26&fontSize=70&fontAlignY=38&desc=Security%20%E2%80%A2%20Linux%20%E2%80%A2%20Low%20Level&descSize=18&descAlignY=62)
+
 ![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&color=B8BB26&center=true&vCenter=true&width=600&lines=%24+whoami;learning+offensive+and+defensive+security;writing+Lua+and+Rust;growing+in+the+terminal)
  
 </div>
