@@ -10,7 +10,7 @@
  
 </div>
  
-## `leaf@red:~$ fastfetch`
+## `leaf@Arch:~$ fastfetch`
  
 <div align="center">
  
@@ -18,12 +18,12 @@
  
 </div>
  
-## `leaf@red:~$ cat about.md`
+## `leaf@Arch:~$ cat about.md`
  
 I study security by building and breaking things in lab environments.
 Currently exploring how attacks work, how to detect them, and how to write my own tools.
  
-## `leaf@red:~$ ls ~/toolbox`
+## `leaf@Arch:~$ ls ~/toolbox`
  
 <div align="center">
  
@@ -33,7 +33,7 @@ Currently exploring how attacks work, how to detect them, and how to write my ow
  
 </div>
  
-## `leaf@red:~$ cat roadmap.mmd`
+## `leaf@Arch:~$ cat roadmap.mmd`
  
 ```mermaid
 flowchart LR
@@ -55,7 +55,7 @@ flowchart LR
     class E blue
 ```
  
-## `leaf@red:~$ tree ~/learning`
+## `leaf@Arch:~$ tree ~/learning`
  
 <details>
 <summary>🔴 Red Team</summary>
@@ -104,7 +104,7 @@ flowchart LR
  
 </details>
  
-## `leaf@red:~$ htop`
+## `leaf@Arch:~$ htop`
  
 <div align="center">
  
