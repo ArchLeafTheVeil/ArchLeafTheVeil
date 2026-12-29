@@ -106,20 +106,6 @@ flowchart LR
  
 ## `leaf@red:~$ htop`
  
-<details open>
-<summary><b>❤️ More Info</b></summary>
-<br>
-<div align="center">
- 
-![stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArchLeafTheVeil&theme=radical)
-![repos-per-language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArchLeafTheVeil&theme=radical)
-![most-commit-language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArchLeafTheVeil&theme=radical)
- 
-![profile-details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArchLeafTheVeil&theme=radical)
- 
-</div>
-</details>
- 
 <div align="center">
  
 ![streak](https://streak-stats.demolab.com?user=ArchLeafTheVeil&hide_border=true&background=050506&ring=ff2d2d&fire=ff2d2d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d4d&sideLabels=ff4d4d&dates=aaaaaa)
