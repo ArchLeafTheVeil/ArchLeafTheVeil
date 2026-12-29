@@ -91,7 +91,8 @@ flowchart LR
 ![streak](https://streak-stats.demolab.com?user=ArchLeafTheVeil&theme=gruvbox&hide_border=true)
  
 ![activity](https://github-readme-activity-graph.vercel.app/graph?username=ArchLeafTheVeil&theme=gruvbox&hide_border=true)
- 
+
+![snake](https://raw.githubusercontent.com/ArchLeafTheVeil/ArchLeafTheVeil/output/snake.svg)
 </div>
  
 > All security practice happens in labs and on systems I am authorized to test.
