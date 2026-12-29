@@ -28,10 +28,14 @@ My focus is red team and web pentest: understanding how attacks work and writing
 <div align="center">
  
 ![skills](https://skillicons.dev/icons?i=arch,linux,bash,lua,rust,python,git,github&theme=dark)
-![burp](https://img.shields.io/badge/Burp_Suite-ff6633?style=for-the-badge&labelColor=050506&logo=burpsuite&logoColor=white)
+ 
+<br>
+ 
+![burp](https://img.shields.io/badge/Burp_Suite-ff6633?style=for-the-badge&labelColor=050506)
 ![nmap](https://img.shields.io/badge/Nmap-7a0f0f?style=for-the-badge&labelColor=050506)
 ![ffuf](https://img.shields.io/badge/ffuf-3d0a0a?style=for-the-badge&labelColor=050506)
-![blood](https://img.shields.io/badge/Blood-exploring-b30000?style=for-the-badge&labelColor=050506) 
+![blood](https://img.shields.io/badge/Blood-exploring-b30000?style=for-the-badge&labelColor=050506)
+ 
 </div>
  
 ## `leaf@red:~$ cat roadmap.mmd`
