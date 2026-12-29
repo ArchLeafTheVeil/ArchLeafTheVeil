@@ -116,10 +116,7 @@ flowchart LR
 ![streak](https://streak-stats.demolab.com?user=ArchLeafTheVeil&hide_border=true&background=050506&ring=ff2d2d&fire=ff2d2d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d4d&sideLabels=ff4d4d&dates=aaaaaa)
  
 ![activity](https://github-readme-activity-graph.vercel.app/graph?username=ArchLeafTheVeil&bg_color=050506&color=ff4d4d&line=ff2d2d&point=ffffff&area=true&hide_border=true)
- 
-<!-- Depois que o workflow snake rodar, tire esta linha e a de baixo do comentário
-![snake](https://raw.githubusercontent.com/ArchLeafTheVeil/ArchLeafTheVeil/output/snake.svg)
--->
+
  
 </div>
  
