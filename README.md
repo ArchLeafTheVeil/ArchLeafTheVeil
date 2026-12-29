@@ -1,16 +1,16 @@
 <div align="center">
  
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:050506,50:5c0a0a,100:ff2d2d&height=220&section=header&text=leaf&fontColor=ffffff&fontSize=75&fontAlignY=36&desc=Red%20Team%20%E2%80%A2%20Blue%20Team%20%E2%80%A2%20Low%20Level&descSize=18&descAlignY=58&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:050506,50:5c0a0a,100:ff2d2d&height=220&section=header&text=leaf&fontColor=ffffff&fontSize=75&fontAlignY=36&desc=Red%20Team%20%E2%80%A2%20Web%20Pentest&descSize=18&descAlignY=58&animation=fadeIn)
  
-![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&color=FF4D4D&center=true&vCenter=true&width=600&lines=leaf%40red%3A~%24+whoami;offensive+and+defensive+security;learning+Blood%2C+Rust+and+Lua;growing+in+the+terminal)
+![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&color=FF4D4D&center=true&vCenter=true&width=600&lines=leaf%40red%3A~%24+whoami;red+team+and+web+pentest;learning+Blood%2C+Rust+and+Lua;growing+in+the+terminal)
  
 ![red](https://img.shields.io/badge/RED_TEAM-learning-ff2d2d?style=for-the-badge&labelColor=050506)
-![blue](https://img.shields.io/badge/BLUE_TEAM-learning-2d7dff?style=for-the-badge&labelColor=050506)
+![web](https://img.shields.io/badge/WEB_PENTEST-learning-b30000?style=for-the-badge&labelColor=050506)
 ![arch](https://img.shields.io/badge/ARCH-btw-1793d1?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=050506)
  
 </div>
  
-## `leaf@Arch:~$ fastfetch`
+## `leaf@red:~$ fastfetch`
  
 <div align="center">
  
@@ -18,12 +18,12 @@
  
 </div>
  
-## `leaf@Arch:~$ cat about.md`
+## `leaf@red:~$ cat about.md`
  
 I study security by building and breaking things in lab environments.
-Currently exploring how attacks work, how to detect them, and how to write my own tools.
+My focus is red team and web pentest: understanding how attacks work and writing my own tools.
  
-## `leaf@Arch:~$ ls ~/toolbox`
+## `leaf@red:~$ ls ~/toolbox`
  
 <div align="center">
  
@@ -31,49 +31,52 @@ Currently exploring how attacks work, how to detect them, and how to write my ow
  
 ![blood](https://img.shields.io/badge/Blood-exploring-b30000?style=for-the-badge&labelColor=050506)
  
+![burp](https://img.shields.io/badge/Burp_Suite-ff6633?style=for-the-badge&labelColor=050506&logo=burpsuite&logoColor=white)
+![nmap](https://img.shields.io/badge/Nmap-7a0f0f?style=for-the-badge&labelColor=050506)
+![ffuf](https://img.shields.io/badge/ffuf-3d0a0a?style=for-the-badge&labelColor=050506)
+ 
 </div>
  
-## `leaf@Arch:~$ cat roadmap.mmd`
+## `leaf@red:~$ cat roadmap.mmd`
  
 ```mermaid
 flowchart LR
-    A[Linux & Networking] --> B[Bash & Lua]
-    B --> C[Rust & Blood]
-    A --> D[Red Team]
-    A --> E[Blue Team]
-    C --> F[Own security tools]
-    D --> F
-    E --> F
+    A[Linux & Networking] --> B[Web & HTTP]
+    B --> C[Web Pentest]
+    C --> D[Red Team]
+    A --> E[Lua, Rust & Blood]
+    E --> F[Own tools]
+    F --> D
  
     classDef base fill:#050506,stroke:#ffffff,color:#ffffff
     classDef code fill:#3d0a0a,stroke:#ff4d4d,color:#ffffff
     classDef red fill:#7a0f0f,stroke:#ff2d2d,color:#ffffff
-    classDef blue fill:#0f2d7a,stroke:#2d7dff,color:#ffffff
-    class A,F base
-    class B,C code
-    class D red
-    class E blue
+    class A,B base
+    class E,F code
+    class C,D red
 ```
  
-## `leaf@Arch:~$ tree ~/learning`
+## `leaf@red:~$ tree ~/learning`
+ 
+<details>
+<summary>🕸️ Web Pentest</summary>
+ 
+- [ ] HTTP, cookies and sessions
+- [ ] OWASP Top 10
+- [ ] Access control
+- [ ] SQL injection and XSS
+- [ ] Authentication flaws
+- [ ] Reporting
+ 
+</details>
  
 <details>
 <summary>🔴 Red Team</summary>
  
 - [ ] Reconnaissance and enumeration
-- [ ] Web vulnerabilities
 - [ ] Privilege escalation on Linux
 - [ ] Active Directory basics
- 
-</details>
- 
-<details>
-<summary>🔵 Blue Team</summary>
- 
-- [ ] Log analysis
-- [ ] Network traffic analysis
-- [ ] System hardening
-- [ ] Detection rules
+- [ ] Knowing how attacks are detected
  
 </details>
  
@@ -104,7 +107,7 @@ flowchart LR
  
 </details>
  
-## `leaf@Arch:~$ htop`
+## `leaf@red:~$ htop`
  
 <div align="center">
  
