@@ -2,11 +2,6 @@
  
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:050506,50:5c0a0a,100:ff2d2d&height=220&section=header&text=leaf&fontColor=ffffff&fontSize=75&fontAlignY=36&desc=Red%20Team%20%E2%80%A2%20Blue%20Team%20%E2%80%A2%20Low%20Level&descSize=18&descAlignY=58&animation=fadeIn)
  
-```text
-█   █▀▀ ▄▀█ █▀▀
-█▄▄ ██▄ █▀█ █▀
-```
- 
 ![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&color=FF4D4D&center=true&vCenter=true&width=600&lines=leaf%40red%3A~%24+whoami;offensive+and+defensive+security;learning+Blood%2C+Rust+and+Lua;growing+in+the+terminal)
  
 ![red](https://img.shields.io/badge/RED_TEAM-learning-ff2d2d?style=for-the-badge&labelColor=050506)
@@ -116,7 +111,6 @@ flowchart LR
 ![streak](https://streak-stats.demolab.com?user=ArchLeafTheVeil&hide_border=true&background=050506&ring=ff2d2d&fire=ff2d2d&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff4d4d&sideLabels=ff4d4d&dates=aaaaaa)
  
 ![activity](https://github-readme-activity-graph.vercel.app/graph?username=ArchLeafTheVeil&bg_color=050506&color=ff4d4d&line=ff2d2d&point=ffffff&area=true&hide_border=true)
-
  
 </div>
  
