@@ -88,9 +88,6 @@ flowchart LR
  
 <div align="center">
  
-![stats](https://github-readme-stats.vercel.app/api?username=ArchLeafTheVeil&show_icons=true&theme=gruvbox&hide_border=true)
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ArchLeafTheVeil&layout=compact&theme=gruvbox&hide_border=true)
- 
 ![streak](https://streak-stats.demolab.com?user=ArchLeafTheVeil&theme=gruvbox&hide_border=true)
  
 ![activity](https://github-readme-activity-graph.vercel.app/graph?username=ArchLeafTheVeil&theme=gruvbox&hide_border=true)
