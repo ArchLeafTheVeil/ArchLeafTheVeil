@@ -20,7 +20,7 @@
  
 ## `leaf@Arch:~$ cat about.md`
  
-**I learn by breaking things in the lab and figuring out why they broke.**
+I learn by breaking things in the lab and figuring out why they broke.
 Focused on web pentesting and red team, building small tools along the way.
 
 <div align="center">
