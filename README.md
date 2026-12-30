@@ -20,8 +20,15 @@
  
 ## `leaf@Arch:~$ cat about.md`
  
-I study security by building and breaking things in lab environments.
-My focus is red team and web pentest: understanding how attacks work and writing my own tools.
+**I learn by breaking things in the lab and figuring out why they broke.**
+Focused on web pentesting and red team, building small tools along the way.
+
+```yaml
+focus:    [web pentest, red team]
+learning: [Lua, Rust, Blood]
+method:   break it, understand it, document it
+scope:    labs and authorized targets only
+```
  
 ## `leaf@Arch:~$ ls ~/toolbox`
  
