@@ -24,10 +24,11 @@
 Focused on web pentesting and red team, building small tools along the way.
 
 ```yaml
-focus:    [web pentest, red team]
-learning: [Lua, Rust, Blood]
-method:   break it, understand it, document it
-scope:    labs and authorized targets only
+<div align="center">
+
+![about](about.svg)
+
+</div>
 ```
  
 ## `leaf@Arch:~$ ls ~/toolbox`
